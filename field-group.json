@@ -263,11 +263,14 @@
             "type": "boolean"
         },
         "priority": {
-            "type": "string",
-            "enum": [
-                "high",
-                "low"
-            ]
+          "type": "string",
+          "enum": [ "high", "default", "low" ],
+          "default": "high"
+        },
+        "order": {
+          "type": "integer",
+          "default": 0,
+          "minimum": 0
         },
         "default_hidden": {
             "type": "boolean"
