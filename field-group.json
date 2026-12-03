@@ -264,10 +264,12 @@
         },
         "priority": {
             "type": "string",
-            "enum": [
-                "high",
-                "low"
-            ]
+            "enum": [ "high", "default", "low" ],
+            "default": "high"
+        },
+        "order": {
+            "type": "integer",
+            "default": 0
         },
         "default_hidden": {
             "type": "boolean"
