@@ -264,7 +264,10 @@
         },
         "priority": {
             "type": "string",
-            "enum": [ "high", "default", "low" ],
+            "enum": [
+                "high",
+                "low"
+            ],
             "default": "high"
         },
         "order": {
