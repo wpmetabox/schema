@@ -194,6 +194,11 @@
                                 "icon": {
                                     "type": "string",
                                     "description": "Tab icon, support dashicons (default), can be class name or URL for custom icon"
+                                },
+                                "order": {
+                                    "type": "integer",
+                                    "minimum": 0,
+                                    "description": "Tab order. Tabs with lower numbers appear first."
                                 }
                             },
                             "required": [
